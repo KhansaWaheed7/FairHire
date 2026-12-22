@@ -1,0 +1,4 @@
+Job: Junior Python Developer
+Required skills: Python, SQL, Django
+Minimum relevant experience: 1 year
+Description: Seeking a junior developer with practical Python programming, SQL database knowledge and exposure to Django. Academic or personal projects may demonstrate relevant skills.

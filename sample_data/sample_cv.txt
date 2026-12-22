@@ -1,0 +1,20 @@
+Sample Candidate
+Email: candidate@example.com
+Phone: +1 555 010 2222
+
+SUMMARY
+Junior software developer with 1.5 years of project and internship experience.
+
+SKILLS
+Python, SQL, Django, Git, HTML, CSS
+
+EDUCATION
+Bachelor of Science in Computer Science
+
+PROJECTS
+- Inventory API built with Django and PostgreSQL.
+- Student record management application using Python and SQL.
+
+EXPERIENCE
+Software Development Intern – 1.5 years
+Worked on Python APIs, database queries and bug fixes.
